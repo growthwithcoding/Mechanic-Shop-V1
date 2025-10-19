@@ -133,11 +133,40 @@ dmypy.json
 .DS_Store
 Thumbs.db
 
-# Database
+# Database files
 *.db
 *.sqlite
 *.sqlite3
+*.sql.backup
+*.dump
 
-# Config files with sensitive data
+# Configuration files with sensitive data
 config_local.py
 secrets.py
+.env.local
+.env.production
+
+# MySQL
+mysql-data/
+*.ibd
+*.frm
+*.MYD
+*.MYI
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Flask-specific
+instance/
+.webassets-cache
+flask_session/
+
+# Migration temp files
+migrations/versions/*.pyc
+alembic.ini.bak
